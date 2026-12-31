@@ -120,6 +120,11 @@ figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-to
   color: #fff; background: linear-gradient(140deg, var(--navy), var(--accent));
 }
 .vr p { margin-top: 0; }
+.vr .sub { margin-top: 4px; }
+.awards {
+  background: #fff8e1; border: 1px solid #f3dc94; color: #5c4a12;
+  border-radius: 10px; padding: 10px 14px; font-size: 15px;
+}
 
 /* Habilidades */
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
