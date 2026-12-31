@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bastián Lazo Neira · Desarrollador Full Stack &amp; Móvil</title>
+  <meta name="description" content="Portafolio de Bastián Lazo Neira, Ingeniero en Informática con especialización en Ciencia de Datos. Desarrollo web, móvil e inteligencia artificial.">
+  <meta property="og:title" content="Bastián Lazo Neira · Desarrollador Full Stack & Móvil">
+  <meta property="og:description" content="Ingeniero en Informática. Apps móviles, plataformas web e inteligencia artificial.">
+  <meta property="og:image" content="img/monsite-ia.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B365D'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EBL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#inicio">Bastián Lazo</a>
+      <nav aria-label="Secciones">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacion">Formación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Ingeniero en Informática · Especialización en Ciencia de Datos</p>
+        <h1>Bastián Lazo Neira</h1>
+        <p class="role">Desarrollador Full Stack &amp; Móvil · Inteligencia Artificial y Machine Learning</p>
+        <p class="lead">Desarrollo plataformas web, aplicaciones móviles y modelos de Machine Learning, desde el diseño hasta el despliegue en producción. Me motiva enfrentar nuevos desafíos, aprender rápido y aportar con una mirada analítica y orientada a resultados.</p>
+        <div class="actions">
+          <a class="btn primary" href="CV_Bastian_Lazo_2026.pdf" download>Descargar CV</a>
+          <a class="btn" href="https://github.com/BastianLazo" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="mailto:bastianlazo0933@gmail.com">Contactar</a>
+        </div>
+        <ul class="facts" aria-label="Resumen">
+          <li><strong>3</strong><span>proyectos reales</span></li>
+          <li><strong>5</strong><span>modelos de IA en producción</span></li>
+          <li><strong>91 %</strong><span>de acierto máximo</span></li>
+          <li><strong>Android e iOS</strong><span>app multiplataforma</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="wrap">
+        <h2>Proyectos</h2>
+
+        <article class="project">
+          <div class="project-head">
+            <div>
+              <h3>Tarjeta de Beneficios CODAR Reñaca</h3>
+              <p class="meta">Desarrollador de Software Freelance · 2026 – actualidad · Reñaca, Viña del Mar</p>
+            </div>
+            <span class="tag live">Cliente real</span>
+          </div>
+          <p>Plataforma de beneficios de la Corporación de Adelanto y Desarrollo de Reñaca: una app móvil con tarjeta digital y código QR para los beneficiarios, una interfaz para que los comercios escaneen y registren cada beneficio, y un panel web de administración con estadísticas en vivo.</p>
+          <ul class="points">
+            <li><strong>App multiplataforma</strong> para Android e iOS en React Native (Expo): tarjeta con QR, beneficios, mapa de comercios, puntos y notificaciones push.</li>
+            <li><strong>Backend en Firebase:</strong> Firestore, Authentication, Cloud Functions y Cloud Storage, con reglas de seguridad cubiertas por pruebas automáticas y correos con Amazon SES.</li>
+            <li><strong>Calidad:</strong> auditorías de seguridad, pruebas de carga, accesibilidad, integración continua con GitHub Actions y compilación para Google Play y App Store.</li>
+            <li><strong>Gestión:</strong> levantamiento de requerimientos, historias de usuario, planificación por hitos y control de cambios con el cliente.</li>
+          </ul>
+          <div class="gallery phones">
+            <figure><img src="img/codar-tarjeta.webp" alt="Tarjeta digital con código QR" loading="lazy" width="540" height="1110"><figcaption>Tarjeta digital</figcaption></figure>
+            <figure><img src="img/codar-beneficios.webp" alt="Categorías de beneficios" loading="lazy" width="540" height="1110"><figcaption>Beneficios</figcaption></figure>
+            <figure><img src="img/codar-detalle.webp" alt="Detalle de un beneficio" loading="lazy" width="540" height="1110"><figcaption>Detalle</figcaption></figure>
+            <figure><img src="img/codar-mapa.webp" alt="Mapa de comercios" loading="lazy" width="540" height="1110"><figcaption>Mapa</figcaption></figure>
+          </div>
+          <figure class="wide"><img src="img/codar-panel.webp" alt="Resumen del panel de administración" loading="lazy" width="1400" height="674"><figcaption>Panel web de administración</figcaption></figure>
+          <p class="stack">React Native · Expo · JavaScript · Firebase · Cloud Functions · Node.js · Amazon SES · GitHub Actions · Jest</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <div>
+              <h3>Monsite · E-commerce con Inteligencia Artificial</h3>
+              <p class="meta">Responsable de IA y Desarrollador · Proyecto Capstone Duoc UC · Ago – Nov 2026</p>
+            </div>
+            <a class="tag link" href="https://monsite.cl" target="_blank" rel="noopener">monsite.cl ↗</a>
+          </div>
+          <p>Tienda online de productos capilares con «Diagnostica tu cabello»: el cliente sube dos fotos (la raíz y el largo) y la IA analiza su cabello y le recomienda productos de la tienda. Desarrollado con Scrum en 4 sprints, con 268 pruebas automáticas.</p>
+          <ul class="points">
+            <li><strong>5 modelos de visión por computadora</strong> basados en ResNet50 (transfer learning y fine-tuning) con TensorFlow/Keras: tipo de cabello (89 % de acierto), frizz (91 %), condición, historial químico y cuero cabelludo.</li>
+            <li><strong>API de IA en la nube:</strong> microservicio en Python (Flask) con Docker en Google Cloud Run, con límite de análisis por persona y respuesta «no concluyente» cuando el modelo no está seguro.</li>
+            <li><strong>Recomendador</strong> que sugiere productos con stock según el diagnóstico, con etiquetas editables por el administrador.</li>
+            <li><strong>Datos y privacidad:</strong> preparación de datasets (1.739 fotos revisadas a mano para el modelo químico), aumento de datos y consentimiento revocable para el uso de las fotos.</li>
+          </ul>
+          <div class="gallery split">
+            <figure><img src="img/monsite-tienda.webp" alt="Portada de la tienda Monsite" loading="lazy" width="1400" height="875"><figcaption>Tienda</figcaption></figure>
+            <figure><img src="img/monsite-analisis.webp" alt="Inicio del análisis capilar con IA" loading="lazy" width="560" height="900"><figcaption>Análisis con IA</figcaption></figure>
+          </div>
+          <figure class="wide"><img src="img/monsite-ia.webp" alt="Pasos del diagnóstico: fotos, análisis con IA y recomendaciones" loading="lazy" width="1400" height="365"><figcaption>Flujo del diagnóstico</figcaption></figure>
+          <p class="stack">Python · TensorFlow · Keras · ResNet50 · Flask · Docker · Google Cloud Run · Google Colab · JavaScript · Firebase</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <div>
+              <h3>EmotionLab VR</h3>
+              <p class="meta">Desarrollador Generalista (Práctica) · CITT Duoc UC · Sep – Nov 2025</p>
+            </div>
+            <span class="tag">Realidad virtual</span>
+          </div>
+          <div class="vr">
+            <svg class="vr-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="20" width="52" height="26" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="21" cy="33" r="6" fill="currentColor"/><circle cx="43" cy="33" r="6" fill="currentColor"/><path d="M28 46c1.5-4 6.5-4 8 0" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>
+            <div>
+              <p>Experiencia interactiva en realidad virtual desarrollada para el Centro de Innovación y Transferencia Tecnológica de Duoc UC, que apoya a estudiantes de enseñanza media en la mejora de su desempeño en presentaciones orales.</p>
+              <ul class="points">
+                <li><strong>Mecánicas interactivas</strong> en Unity y C#, configuración de XR Interaction Toolkit y lógica de movimiento del usuario.</li>
+                <li><strong>Rendimiento:</strong> optimización de las escenas VR.</li>
+                <li><strong>Animación e integración:</strong> animaciones del robot guía, integración de assets y corrección de bugs.</li>
+                <li><strong>Trabajo en equipo</strong> con control de versiones en Git, apoyando distintas áreas según las necesidades del proyecto.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="stack">Unity · C# · XR Interaction Toolkit · Git</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section alt">
+      <div class="wrap">
+        <h2>Habilidades</h2>
+        <div class="skills">
+          <div><h3>Lenguajes</h3><p>Python, JavaScript, SQL, C#</p></div>
+          <div><h3>Web y móvil</h3><p>React, React Native (Expo), Node.js, Express, Flask, APIs REST</p></div>
+          <div><h3>IA y datos</h3><p>TensorFlow / Keras, ResNet50, visión por computadora, Machine Learning, análisis de datos</p></div>
+          <div><h3>Cloud y DevOps</h3><p>Firebase, Google Cloud Run, Docker, Git / GitHub, GitHub Actions, pruebas automatizadas</p></div>
+          <div><h3>Realidad virtual</h3><p>Unity, XR Interaction Toolkit</p></div>
+          <div><h3>Metodologías</h3><p>Scrum, requerimientos, historias de usuario, trabajo colaborativo</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion" class="section">
+      <div class="wrap">
+        <h2>Formación</h2>
+        <div class="edu">
+          <div>
+            <h3>Ingeniería en Informática · Titulado</h3>
+            <p class="meta">Instituto Profesional Duoc UC, Sede Viña del Mar · 2023 – diciembre 2026</p>
+            <p>Especialización en Ciencia de Datos. Analista Programador Computacional, Práctica Laboral (EmotionLab VR), Práctica Profesional y Proyecto Capstone (Monsite) aprobados.</p>
+          </div>
+          <div>
+            <h3>Certificaciones</h3>
+            <ul class="plain">
+              <li>Especialización en Ciencia de Datos · Duoc UC</li>
+              <li>Desarrollo de Aplicaciones · Duoc UC (2024)</li>
+              <li>Inglés Intermedio Alto · Certificación Internacional Duoc UC</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <div class="wrap">
+        <h2>Contacto</h2>
+        <p>¿Tienes un proyecto o una vacante? Conversemos.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:bastianlazo0933@gmail.com">bastianlazo0933@gmail.com</a>
+          <a class="btn" href="https://github.com/BastianLazo" target="_blank" rel="noopener">github.com/BastianLazo</a>
+          <a class="btn" href="CV_Bastian_Lazo_2026.pdf" download>Descargar CV</a>
+        </div>
+        <p class="where">Viña del Mar, Chile</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">© 2026 Bastián Lazo Neira</footer>
+</body>
+</html>
