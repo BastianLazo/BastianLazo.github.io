@@ -101,6 +101,8 @@ a { color: var(--accent); }
 .gallery { display: grid; gap: 14px; margin-bottom: 14px; }
 .gallery.phones { grid-template-columns: repeat(4, 1fr); }
 .gallery.split { grid-template-columns: 2.2fr 1fr; align-items: start; }
+.gallery.trio { grid-template-columns: repeat(3, 1fr); align-items: start; }
+.sub { margin: 22px 0 12px; color: var(--navy); font-size: 17px; }
 figure { margin: 0; }
 figure img { border-radius: 12px; border: 1px solid var(--line); width: 100%; height: auto; }
 .gallery.phones img { border-radius: 18px; }
@@ -145,7 +147,8 @@ figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-to
   .nav nav a { font-size: 14px; }
   .facts { grid-template-columns: repeat(2, 1fr); }
   .gallery.phones { grid-template-columns: repeat(2, 1fr); }
-  .gallery.split, .edu, .skills { grid-template-columns: 1fr; }
+  .gallery.split, .gallery.trio, .edu, .skills { grid-template-columns: 1fr; }
+  .gallery.trio img { max-width: 460px; margin-inline: auto; }
   .project { padding: 20px; }
   .project-head { flex-direction: column; }
   .vr { grid-template-columns: 1fr; }
