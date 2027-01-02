@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filo Barbería · Cortes, fade y barba en Viña del Mar</title>
+  <meta name="description" content="Barbería en Viña del Mar: cortes clásicos y modernos, fade, perfilado de barba y afeitado con toalla caliente. Reserva tu hora online por WhatsApp.">
+  <meta name="theme-color" content="#0f0f10">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Filo Barbería · Viña del Mar">
+  <meta property="og:description" content="Cortes, fade y barba con reserva online. Reserva tu hora en minutos.">
+  <meta property="og:image" content="img/hero-sm.webp">
+  <meta property="og:locale" content="es_CL">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f0f10'/%3E%3Cpath d='M20 16h24v6H27v8h14v6H27v12h-7z' fill='%23c9a45c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-sm.webp 900w, img/hero.webp 1920w" imagesizes="100vw">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Filo Barbería",
+    "image": "img/hero.webp",
+    "telephone": "+56 9 1234 5678",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Valparaíso 1234",
+      "addressLocality": "Viña del Mar",
+      "addressRegion": "Valparaíso",
+      "addressCountry": "CL"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -33.0246, "longitude": -71.5536 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "18:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "214" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="demo-bar" role="note">
+    Sitio de demostración · Diseño y desarrollo: <a href="https://bastianlazo.github.io" target="_blank" rel="noopener">Bastián Lazo</a> · ¿Quieres una página así para tu negocio? <a href="mailto:bastianlazo0933@gmail.com?subject=Quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio">Escríbeme</a>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#inicio" aria-label="Filo Barbería, inicio">
+        <span class="logo-mark" aria-hidden="true">F</span>
+        <span>FILO <small>BARBERÍA</small></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#galeria">Galería</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a class="btn btn-gold btn-sm" href="#reservar">Reservar hora</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero" id="inicio">
+      <picture>
+        <source media="(max-width: 700px)" srcset="img/hero-sm.webp">
+        <img class="hero-img" src="img/hero.webp" alt="Barbero cortando el pelo a un cliente en el local" width="1920" height="1280" fetchpriority="high">
+      </picture>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-content">
+        <p class="status" id="status" aria-live="polite"><span class="dot"></span><span id="status-text">Revisando horario…</span></p>
+        <h1>Tu mejor corte,<br><span>sin esperas.</span></h1>
+        <p class="hero-lead">Cortes clásicos y modernos, fade y barba en el centro de Viña del Mar. Reserva online en menos de un minuto.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#reservar">Reservar hora</a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios y precios</a>
+        </div>
+        <ul class="hero-proof" aria-label="Por qué elegirnos">
+          <li><strong>4,9 ★</strong><span>214 reseñas en Google</span></li>
+          <li><strong>+8 años</strong><span>cortando en Viña</span></li>
+          <li><strong>3</strong><span>barberos expertos</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section" id="servicios">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Servicios y precios</p>
+          <h2>Precios claros, sin sorpresas</h2>
+          <p>Todos los servicios incluyen lavado, asesoría de estilo y productos profesionales.</p>
+        </header>
+        <div class="services">
+          <article class="service reveal">
+            <div class="service-top"><h3>Corte clásico</h3><p class="price">$12.000</p></div>
+            <p>Tijera y máquina, terminado con navaja en nuca y patillas.</p>
+            <p class="time">40 min</p>
+          </article>
+          <article class="service reveal featured">
+            <span class="badge">Más pedido</span>
+            <div class="service-top"><h3>Fade / degradado</h3><p class="price">$14.000</p></div>
+            <p>Low, mid o high fade con transición limpia y perfilado a navaja.</p>
+            <p class="time">45 min</p>
+          </article>
+          <article class="service reveal">
+            <div class="service-top"><h3>Corte + barba</h3><p class="price">$20.000</p></div>
+            <p>El combo completo: corte a elección y perfilado de barba con toalla caliente.</p>
+            <p class="time">60 min</p>
+          </article>
+          <article class="service reveal">
+            <div class="service-top"><h3>Perfilado de barba</h3><p class="price">$9.000</p></div>
+            <p>Diseño, rebaje y contornos con navaja, más aceite hidratante.</p>
+            <p class="time">25 min</p>
+          </article>
+          <article class="service reveal">
+            <div class="service-top"><h3>Afeitado tradicional</h3><p class="price">$12.000</p></div>
+            <p>Ritual con toalla caliente, espuma a brocha y navaja clásica.</p>
+            <p class="time">35 min</p>
+          </article>
+          <article class="service reveal">
+            <div class="service-top"><h3>Corte niño (hasta 12 años)</h3><p class="price">$10.000</p></div>
+            <p>Con paciencia y buena onda, para que vuelvan felices.</p>
+            <p class="time">30 min</p>
+          </article>
+        </div>
+        <p class="note reveal">Aceptamos efectivo, débito, crédito y transferencia. Si no puedes llegar, avísanos con 2 horas de anticipación.</p>
+      </div>
+    </section>
+
+    <!-- Nosotros / equipo -->
+    <section class="section alt" id="equipo">
+      <div class="wrap about">
+        <div class="about-img reveal">
+          <img src="img/nosotros.webp" alt="Barbero trabajando con máquina en un corte" width="800" height="1000" loading="lazy">
+        </div>
+        <div class="about-text reveal">
+          <p class="kicker">Nuestro equipo</p>
+          <h2>Barberos que escuchan antes de cortar</h2>
+          <p>En Filo creemos que un buen corte empieza con una buena conversación. Te preguntamos cómo te peinas, a qué te dedicas y cuánto tiempo le quieres dedicar a tu pelo, y a partir de eso te proponemos el estilo que mejor te queda.</p>
+          <ul class="team">
+            <li><span class="avatar" aria-hidden="true">MA</span><div><strong>Matías</strong><span>Fundador · Especialista en fade</span></div></li>
+            <li><span class="avatar" aria-hidden="true">JP</span><div><strong>Javier</strong><span>Barba y afeitado tradicional</span></div></li>
+            <li><span class="avatar" aria-hidden="true">CA</span><div><strong>Camila</strong><span>Cortes clásicos y diseños</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="section" id="galeria">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Galería</p>
+          <h2>El local y nuestro trabajo</h2>
+          <p>Más trabajos en nuestro Instagram <a href="#" aria-disabled="true">@filobarberia</a>.</p>
+        </header>
+        <div class="gallery">
+          <button class="g reveal" data-full="img/g-local.webp"><img src="img/g-local.webp" alt="Interior del local con luces cálidas" width="960" height="720" loading="lazy"></button>
+          <button class="g reveal" data-full="img/g-corte.webp"><img src="img/g-corte.webp" alt="Corte de pelo con tijera y peine" width="960" height="720" loading="lazy"></button>
+          <button class="g reveal" data-full="img/g-herramientas.webp"><img src="img/g-herramientas.webp" alt="Brocha, navajas y peines sobre la estación de trabajo" width="960" height="720" loading="lazy"></button>
+          <button class="g reveal" data-full="img/g-tijeras.webp"><img src="img/g-tijeras.webp" alt="Tijeras colgadas en la pared" width="960" height="720" loading="lazy"></button>
+          <button class="g reveal" data-full="img/g-sillon.webp"><img src="img/g-sillon.webp" alt="Sillón de barbero clásico" width="960" height="720" loading="lazy"></button>
+          <button class="g reveal" data-full="img/g-peine.webp"><img src="img/g-peine.webp" alt="Tijera y peine de barbero" width="960" height="720" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reserva -->
+    <section class="section booking-section" id="reservar">
+      <div class="wrap booking">
+        <div class="booking-info reveal">
+          <p class="kicker">Reserva online</p>
+          <h2>Reserva tu hora en menos de un minuto</h2>
+          <p>Elige el servicio, el barbero y la hora. Te confirmamos al tiro por WhatsApp.</p>
+          <ul class="checks">
+            <li>Sin llamadas ni esperas</li>
+            <li>Confirmación por WhatsApp</li>
+            <li>Cambia o cancela cuando quieras</li>
+          </ul>
+        </div>
+        <form class="form reveal" id="form" novalidate>
+          <div class="field">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" name="nombre" autocomplete="given-name" required placeholder="Ej: Diego">
+          </div>
+          <div class="field">
+            <label for="servicio">Servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Elige un servicio</option>
+              <option>Corte clásico · $12.000</option>
+              <option>Fade / degradado · $14.000</option>
+              <option>Corte + barba · $20.000</option>
+              <option>Perfilado de barba · $9.000</option>
+              <option>Afeitado tradicional · $12.000</option>
+              <option>Corte niño · $10.000</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="barbero">Barbero</label>
+            <select id="barbero" name="barbero">
+              <option>Cualquiera disponible</option>
+              <option>Matías</option>
+              <option>Javier</option>
+              <option>Camila</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="fecha">Día</label>
+              <input id="fecha" name="fecha" type="date" required>
+            </div>
+            <div class="field">
+              <label for="hora">Hora</label>
+              <select id="hora" name="hora" required disabled>
+                <option value="">Elige primero el día</option>
+              </select>
+            </div>
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button class="btn btn-gold btn-block" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z" fill="currentColor"/></svg>
+            Reservar por WhatsApp
+          </button>
+          <p class="form-hint">Se abrirá WhatsApp con tu reserva lista para enviar.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section class="section alt" id="opiniones">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Opiniones</p>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p><strong class="stars" aria-hidden="true">★★★★★</strong> 4,9 de 5 · 214 reseñas en Google</p>
+        </header>
+        <div class="reviews">
+          <figure class="review reveal">
+            <blockquote>“El mejor fade que me han hecho. Matías se toma su tiempo y el resultado se nota. Reservé por la página y me atendieron a la hora exacta.”</blockquote>
+            <figcaption><span class="avatar sm" aria-hidden="true">DR</span> Diego R. <span class="stars" aria-label="5 estrellas">★★★★★</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>“El afeitado con toalla caliente es otra cosa. Ambiente relajado, buena música y súper limpio. Ya es mi barbería fija.”</blockquote>
+            <figcaption><span class="avatar sm" aria-hidden="true">FS</span> Felipe S. <span class="stars" aria-label="5 estrellas">★★★★★</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>“Llevé a mi hijo de 6 años y salió feliz. Tuvieron mucha paciencia. Precios justos y se puede pagar con tarjeta.”</blockquote>
+            <figcaption><span class="avatar sm" aria-hidden="true">CM</span> Carolina M. <span class="stars" aria-label="5 estrellas">★★★★★</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horario y ubicación -->
+    <section class="section" id="ubicacion">
+      <div class="wrap location">
+        <div class="reveal">
+          <p class="kicker">Horario y ubicación</p>
+          <h2>Te esperamos en el centro de Viña</h2>
+          <p class="address">Av. Valparaíso 1234, local 5, Viña del Mar<br><span>A dos cuadras de la estación Viña del Mar del Metro Valparaíso.</span></p>
+          <table class="hours" aria-label="Horario de atención">
+            <tbody id="hours">
+              <tr data-day="1"><th>Lunes</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="2"><th>Martes</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="3"><th>Miércoles</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="4"><th>Jueves</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="5"><th>Viernes</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="6"><th>Sábado</th><td>10:00 – 18:00</td></tr>
+              <tr data-day="0"><th>Domingo</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+          <div class="loc-actions">
+            <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=-33.0246,-71.5536" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn-ghost" href="#reservar">Reservar hora</a>
+          </div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa de la ubicación de Filo Barbería" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5596%2C-33.0281%2C-71.5476%2C-33.0211&amp;layer=mapnik&amp;marker=-33.0246%2C-71.5536"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="section alt" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head reveal">
+          <p class="kicker">Preguntas frecuentes</p>
+          <h2>¿Tienes dudas?</h2>
+        </header>
+        <div class="faq reveal">
+          <details><summary>¿Atienden sin reserva?</summary><p>Sí, si hay un barbero libre. Igual te recomendamos reservar, sobre todo viernes y sábado, que son los días con más público.</p></details>
+          <details><summary>¿Cómo cambio o cancelo mi hora?</summary><p>Respóndenos por el mismo chat de WhatsApp donde confirmaste. Te pedimos avisar con al menos 2 horas de anticipación.</p></details>
+          <details><summary>¿Qué medios de pago aceptan?</summary><p>Efectivo, débito, crédito y transferencia.</p></details>
+          <details><summary>¿Tienen estacionamiento?</summary><p>No tenemos estacionamiento propio, pero hay estacionamientos pagados a media cuadra y estamos a pasos del Metro.</p></details>
+          <details><summary>¿Venden productos?</summary><p>Sí: ceras, pomadas, aceites y bálsamos para barba de marcas profesionales. Pregúntale a tu barbero cuál te conviene.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-inner reveal">
+        <h2>¿Listo para tu próximo corte?</h2>
+        <a class="btn btn-gold" href="#reservar">Reservar hora</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="logo" href="#inicio"><span class="logo-mark" aria-hidden="true">F</span><span>FILO <small>BARBERÍA</small></span></a>
+        <p>Av. Valparaíso 1234, local 5, Viña del Mar</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Instagram (demo)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7.9c0-1.5-.5-2.9-1.5-3.9A5.4 5.4 0 0 0 16.5 2.5C15 2.4 9 2.4 7.5 2.5A5.4 5.4 0 0 0 3.6 4 5.4 5.4 0 0 0 2.1 7.9c-.1 1.5-.1 6.7 0 8.2 0 1.5.5 2.9 1.5 3.9a5.4 5.4 0 0 0 3.9 1.5c1.5.1 7.5.1 9 0a5.4 5.4 0 0 0 3.9-1.5 5.4 5.4 0 0 0 1.5-3.9c.1-1.5.1-6.7 0-8.2Zm-2.1 9.8a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.2 3.2 0 0 1 6.3 4.5c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z" fill="currentColor"/></svg></a>
+        <a href="#reservar" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z" fill="currentColor"/></svg></a>
+      </div>
+      <p class="credit">© <span id="year">2027</span> Filo Barbería · Sitio de demostración. Fotos de dominio público (CC0). Diseño y desarrollo: <a href="https://bastianlazo.github.io" target="_blank" rel="noopener">Bastián Lazo</a>.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="#reservar" aria-label="Reservar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z" fill="currentColor"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lb-close" aria-label="Cerrar imagen">×</button>
+    <img id="lb-img" alt="">
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

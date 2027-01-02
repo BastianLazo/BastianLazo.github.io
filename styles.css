@@ -126,6 +126,17 @@ figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-to
   border-radius: 10px; padding: 10px 14px; font-size: 15px;
 }
 
+/* Demos */
+.demos-lead { color: var(--muted); max-width: 720px; margin: -10px 0 24px; }
+.demos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.demo { display: block; text-decoration: none; color: inherit; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 10px 30px rgba(27, 54, 93, 0.06); transition: transform .15s ease, box-shadow .15s ease; }
+.demo:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(27, 54, 93, 0.12); }
+.demo img { width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+.demo-body { padding: 18px 22px 22px; }
+.demo h3 { margin: 0 0 6px; color: var(--navy); font-size: 20px; }
+.demo p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+.demo-link { color: var(--accent); font-weight: 600; font-size: 15px; }
+
 /* Habilidades */
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .skills > div { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
@@ -152,7 +163,7 @@ figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-to
   .nav nav a { font-size: 14px; }
   .facts { grid-template-columns: repeat(2, 1fr); }
   .gallery.phones { grid-template-columns: repeat(2, 1fr); }
-  .gallery.split, .gallery.trio, .edu, .skills { grid-template-columns: 1fr; }
+  .gallery.split, .gallery.trio, .edu, .skills, .demos { grid-template-columns: 1fr; }
   .gallery.trio img { max-width: 460px; margin-inline: auto; }
   .project { padding: 20px; }
   .project-head { flex-direction: column; }
