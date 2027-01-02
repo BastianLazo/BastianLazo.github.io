@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brasa &amp; Sal · Cocina de mar y parrilla en Valparaíso</title>
+  <meta name="description" content="Restorán de cocina de mar y parrilla en el Cerro Alegre, Valparaíso. Revisa la carta, reserva tu mesa por WhatsApp o pide para llevar.">
+  <meta name="theme-color" content="#f7f1e8">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Brasa & Sal · Valparaíso">
+  <meta property="og:description" content="Cocina de mar y parrilla con vista a la bahía. Reserva tu mesa en minutos.">
+  <meta property="og:image" content="img/hero.webp">
+  <meta property="og:locale" content="es_CL">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23b5532f'/%3E%3Cpath d='M32 14c6 8 10 13 10 20a10 10 0 0 1-20 0c0-4 2-7 4-9 0 4 2 6 4 6-1-6 0-11 2-17Z' fill='%23f7f1e8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Brasa & Sal",
+    "image": "img/hero.webp",
+    "servesCuisine": ["Chilena", "Pescados y mariscos", "Parrilla"],
+    "priceRange": "$$",
+    "telephone": "+56 9 8765 4321",
+    "acceptsReservations": "True",
+    "menu": "#carta",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Pasaje Templeman 245, Cerro Alegre",
+      "addressLocality": "Valparaíso",
+      "addressRegion": "Valparaíso",
+      "addressCountry": "CL"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -33.0431, "longitude": -71.6271 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "13:00", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "19:30", "closes": "23:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "13:00", "closes": "17:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "632" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="demo-bar" role="note">
+    Sitio de demostración · Diseño y desarrollo: <a href="https://bastianlazo.github.io" target="_blank" rel="noopener">Bastián Lazo</a> · ¿Quieres una página así para tu negocio? <a href="mailto:bastianlazo0933@gmail.com?subject=Quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio">Escríbeme</a>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#inicio" aria-label="Brasa y Sal, inicio">Brasa <em>&amp;</em> Sal</a>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#carta">Carta</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a class="btn btn-primary btn-sm" href="#reservar">Reservar mesa</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="status" id="status" aria-live="polite"><span class="dot"></span><span id="status-text">Revisando horario…</span></p>
+          <h1>Cocina de mar y fuego, <em>con vista a la bahía</em></h1>
+          <p class="lead">Pescados del día, mariscos de caleta y cortes a la brasa en el corazón del Cerro Alegre. Productos locales, vinos del valle de Casablanca y la mejor puesta de sol de Valparaíso.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#reservar">Reservar mesa</a>
+            <a class="btn btn-outline" href="#carta">Ver la carta</a>
+          </div>
+          <ul class="proof" aria-label="Destacados">
+            <li><strong>4,8 ★</strong> 632 reseñas</li>
+            <li><strong>Terraza</strong> con vista al mar</li>
+            <li><strong>Opciones</strong> vegetarianas y sin gluten</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <img src="img/hero.webp" alt="Salmón a la brasa con verduras asadas" width="900" height="900" fetchpriority="high">
+          <div class="hero-card">
+            <span class="hero-card-kicker">Plato de la semana</span>
+            <strong>Salmón a la brasa</strong>
+            <span>con pebre de mango y papas rústicas · $16.900</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section class="section" id="carta">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Nuestra carta</p>
+          <h2>Del mar y de la brasa</h2>
+          <p>Trabajamos con pesca del día, así que algunos platos pueden variar. Pregunta por las sugerencias del chef.</p>
+        </header>
+
+        <div class="menu-tools reveal">
+          <div class="tabs" role="tablist" aria-label="Secciones de la carta">
+            <button role="tab" aria-selected="true" data-cat="todo">Todo</button>
+            <button role="tab" aria-selected="false" data-cat="compartir">Para compartir</button>
+            <button role="tab" aria-selected="false" data-cat="mar">Del mar</button>
+            <button role="tab" aria-selected="false" data-cat="brasa">De la brasa</button>
+            <button role="tab" aria-selected="false" data-cat="postres">Postres</button>
+            <button role="tab" aria-selected="false" data-cat="bebidas">Bebidas</button>
+          </div>
+          <div class="filters" aria-label="Filtros">
+            <label class="chip"><input type="checkbox" id="f-veg"> Vegetariano</label>
+            <label class="chip"><input type="checkbox" id="f-sg"> Sin gluten</label>
+          </div>
+        </div>
+
+        <div class="menu-list" id="menu-list">
+          <!-- Para compartir -->
+          <article class="dish has-img" data-cat="compartir" data-tags="sg">
+            <img src="img/plato-ostiones.webp" alt="Ostiones dorados" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Ostiones a la mantequilla</h3><p class="price">$11.900</p></div>
+            <p>Ostiones de Tongoy sellados en mantequilla de ajo y limón de Pica.</p><p class="tags"><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+          <article class="dish" data-cat="compartir" data-tags="sg">
+            <div class="dish-body"><div class="dish-top"><h3>Ceviche de reineta</h3><p class="price">$9.900</p></div>
+            <p>Reineta fresca, leche de tigre, cebolla morada, cilantro y camote glaseado.</p><p class="tags"><span class="tag sg">Sin gluten</span><span class="tag hot">Picante</span></p></div>
+          </article>
+          <article class="dish" data-cat="compartir" data-tags="">
+            <div class="dish-body"><div class="dish-top"><h3>Machas a la parmesana</h3><p class="price">$10.500</p></div>
+            <p>Seis machas gratinadas con queso parmesano, vino blanco y mantequilla.</p><p class="tags"></p></div>
+          </article>
+          <article class="dish" data-cat="compartir" data-tags="veg">
+            <div class="dish-body"><div class="dish-top"><h3>Empanaditas de queso y pino de champiñón</h3><p class="price">$6.900</p></div>
+            <p>Seis unidades, fritas al momento, con pebre de la casa.</p><p class="tags"><span class="tag veg">Vegetariano</span></p></div>
+          </article>
+
+          <!-- Del mar -->
+          <article class="dish has-img" data-cat="mar" data-tags="sg">
+            <img src="img/plato-pescado.webp" alt="Filete de pescado sobre verduras" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Pescado del día a la brasa</h3><p class="price">$15.900</p></div>
+            <p>Corvina, congrio o reineta según la caleta, con puré rústico de papas y ensalada chilena.</p><p class="tags"><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+          <article class="dish has-img" data-cat="mar" data-tags="">
+            <img src="img/plato-mariscos.webp" alt="Mariscos con camarones y choritos" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Paila marina de la casa</h3><p class="price">$14.500</p></div>
+            <p>Choritos, almejas, camarones, reineta y pulpo en un caldo de mariscos con pan amasado.</p><p class="tags"></p></div>
+          </article>
+          <article class="dish" data-cat="mar" data-tags="">
+            <div class="dish-body"><div class="dish-top"><h3>Pastel de jaiba</h3><p class="price">$13.900</p></div>
+            <p>Receta porteña de la abuela, gratinado en greda.</p><p class="tags"></p></div>
+          </article>
+          <article class="dish has-img" data-cat="mar" data-tags="sg">
+            <img src="img/plato-sardinas.webp" alt="Sardinas a la parrilla" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Sardinas a la parrilla</h3><p class="price">$9.500</p></div>
+            <p>Sardinas frescas con sal de mar, limón y ensalada de papas con cilantro.</p><p class="tags"><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+
+          <!-- De la brasa -->
+          <article class="dish has-img" data-cat="brasa" data-tags="sg">
+            <img src="img/plato-filete.webp" alt="Filete con espárragos" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Lomo vetado 300 g</h3><p class="price">$18.900</p></div>
+            <p>Madurado 21 días, a la brasa de espino, con espárragos y papas al romero.</p><p class="tags"><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+          <article class="dish has-img" data-cat="brasa" data-tags="sg">
+            <img src="img/plato-costillar.webp" alt="Costillar asado con hierbas" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Costillar de cerdo ahumado</h3><p class="price">$15.500</p></div>
+            <p>Ocho horas de cocción lenta, glaseado con miel de ulmo y merkén.</p><p class="tags"><span class="tag sg">Sin gluten</span><span class="tag hot">Picante</span></p></div>
+          </article>
+          <article class="dish" data-cat="brasa" data-tags="veg sg">
+            <div class="dish-body"><div class="dish-top"><h3>Verduras de temporada a la brasa</h3><p class="price">$10.900</p></div>
+            <p>Zapallo, berenjena, pimentones y choclo con chimichurri, quínoa y queso de cabra.</p><p class="tags"><span class="tag veg">Vegetariano</span><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+
+          <!-- Postres -->
+          <article class="dish has-img" data-cat="postres" data-tags="veg">
+            <img src="img/plato-cheesecake.webp" alt="Cheesecake con frutos rojos" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Cheesecake de maqui</h3><p class="price">$5.900</p></div>
+            <p>Base de galleta, crema de queso y salsa de maqui del sur.</p><p class="tags"><span class="tag veg">Vegetariano</span></p></div>
+          </article>
+          <article class="dish has-img" data-cat="postres" data-tags="veg">
+            <img src="img/plato-brownie.webp" alt="Brownie de chocolate" width="640" height="480" loading="lazy">
+            <div class="dish-body"><div class="dish-top"><h3>Brownie tibio con helado</h3><p class="price">$5.500</p></div>
+            <p>Chocolate 70 %, nueces y helado de vainilla artesanal.</p><p class="tags"><span class="tag veg">Vegetariano</span></p></div>
+          </article>
+          <article class="dish" data-cat="postres" data-tags="veg sg">
+            <div class="dish-body"><div class="dish-top"><h3>Leche asada</h3><p class="price">$4.500</p></div>
+            <p>El clásico chileno, con caramelo de la casa.</p><p class="tags"><span class="tag veg">Vegetariano</span><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+
+          <!-- Bebidas -->
+          <article class="dish" data-cat="bebidas" data-tags="veg sg">
+            <div class="dish-body"><div class="dish-top"><h3>Pisco sour de la casa</h3><p class="price">$5.500</p></div>
+            <p>Pisco 35°, limón de Pica y amargo de angostura. También en versión de maracuyá o sin alcohol.</p><p class="tags"><span class="tag veg">Vegetariano</span><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+          <article class="dish" data-cat="bebidas" data-tags="veg sg">
+            <div class="dish-body"><div class="dish-top"><h3>Copa de vino · Valle de Casablanca</h3><p class="price">desde $5.900</p></div>
+            <p>Sauvignon blanc, chardonnay o pinot noir. Pregunta por la carta de vinos.</p><p class="tags"><span class="tag veg">Vegetariano</span><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+          <article class="dish" data-cat="bebidas" data-tags="veg sg">
+            <div class="dish-body"><div class="dish-top"><h3>Jugos naturales y limonadas</h3><p class="price">$3.900</p></div>
+            <p>Frutilla, mango, frambuesa o limonada de menta y jengibre.</p><p class="tags"><span class="tag veg">Vegetariano</span><span class="tag sg">Sin gluten</span></p></div>
+          </article>
+
+          <p class="empty" id="menu-empty" hidden>No hay platos con esos filtros en esta sección. Prueba con otra o quita un filtro.</p>
+        </div>
+        <p class="menu-note reveal">Precios en pesos chilenos, IVA incluido. Propina sugerida 10 %, voluntaria. Avísanos si tienes alguna alergia.</p>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="section alt" id="nosotros">
+      <div class="wrap about">
+        <div class="about-media reveal">
+          <img class="a1" src="img/amb-ventana.webp" alt="Mesa junto a la ventana con vista al mar" width="640" height="800" loading="lazy">
+          <img class="a2" src="img/amb-vino.webp" alt="Garzón sirviendo vino en copas" width="640" height="640" loading="lazy">
+        </div>
+        <div class="about-text reveal">
+          <p class="kicker">Nuestra historia</p>
+          <h2>Una casona porteña, un fuego y el mar en frente</h2>
+          <p>Brasa &amp; Sal nació en 2016 en una casona de 1920 del Cerro Alegre. Cada mañana compramos el pescado directo a los pescadores de la caleta Portales y encendemos la parrilla con leña de espino.</p>
+          <p>Nuestra cocina es simple y honesta: buenos productos del litoral, cocinados al fuego y servidos con cariño.</p>
+          <ul class="facts">
+            <li><strong>Pesca del día</strong><span>directo de caleta Portales</span></li>
+            <li><strong>Leña de espino</strong><span>para todos nuestros fuegos</span></li>
+            <li><strong>Vinos locales</strong><span>del valle de Casablanca</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reserva -->
+    <section class="section" id="reservar">
+      <div class="wrap booking">
+        <div class="booking-info reveal">
+          <p class="kicker">Reservas</p>
+          <h2>Reserva tu mesa</h2>
+          <p>Elige el día, el turno y la cantidad de personas. Te confirmamos por WhatsApp en minutos.</p>
+          <div class="order">
+            <h3>¿Prefieres comer en casa?</h3>
+            <p>Pide para retirar y te avisamos cuando esté listo.</p>
+            <a class="btn btn-outline" id="takeaway" href="#reservar">Pedir para llevar por WhatsApp</a>
+          </div>
+        </div>
+        <form class="form reveal" id="form" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" autocomplete="name" required placeholder="Ej: Javiera Soto">
+            </div>
+            <div class="field">
+              <label for="personas">Personas</label>
+              <select id="personas" name="personas" required>
+                <option value="">¿Cuántos?</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option><option>8</option>
+                <option value="9+">9 o más (grupo)</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="fecha">Día</label>
+              <input id="fecha" name="fecha" type="date" required>
+            </div>
+            <div class="field">
+              <label for="hora">Hora</label>
+              <select id="hora" name="hora" required disabled>
+                <option value="">Elige primero el día</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="ocasion">Ocasión <span class="opt">(opcional)</span></label>
+            <select id="ocasion" name="ocasion">
+              <option value="">Ninguna en especial</option>
+              <option>Cumpleaños</option>
+              <option>Aniversario</option>
+              <option>Cena de negocios</option>
+              <option>Otra celebración</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="terraza"> Prefiero mesa en la terraza (sujeto a disponibilidad)</label>
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button class="btn btn-primary btn-block" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z" fill="currentColor"/></svg>
+            Reservar por WhatsApp
+          </button>
+          <p class="form-hint">Se abrirá WhatsApp con tu reserva lista para enviar.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Eventos -->
+    <section class="section dark" id="eventos">
+      <div class="wrap events">
+        <div class="reveal">
+          <p class="kicker">Eventos y grupos</p>
+          <h2>Celebra con nosotros</h2>
+          <p>Cumpleaños, cenas de empresa o matrimonios íntimos: tenemos un salón privado para hasta 40 personas, menús de grupo desde $24.900 por persona y maridaje con vinos del valle.</p>
+          <a class="btn btn-light" id="events-btn" href="#reservar">Cotizar un evento</a>
+        </div>
+        <div class="events-grid reveal">
+          <img src="img/amb-mesa.webp" alt="Mesa servida con platos y copas" width="960" height="640" loading="lazy">
+          <img src="img/amb-coctel.webp" alt="Cóctel con naranja en la barra" width="640" height="640" loading="lazy">
+          <img src="img/amb-luces.webp" alt="Lámparas cálidas sobre la barra" width="640" height="640" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section class="section alt" id="opiniones">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Opiniones</p>
+          <h2>Lo que dicen de nosotros</h2>
+          <p><span class="stars" aria-hidden="true">★★★★★</span> 4,8 de 5 · 632 reseñas en Google</p>
+        </header>
+        <div class="reviews">
+          <figure class="review reveal">
+            <blockquote>“La paila marina es de otro planeta y la vista desde la terraza al atardecer vale cada peso. Reservamos por WhatsApp y nos guardaron la mejor mesa.”</blockquote>
+            <figcaption><strong>Valentina P.</strong><span class="stars" aria-label="5 estrellas">★★★★★</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>“Fuimos por un aniversario y nos sorprendieron con un postre. El lomo vetado, perfecto. Atención cálida y sin apuro.”</blockquote>
+            <figcaption><strong>Rodrigo y Fernanda</strong><span class="stars" aria-label="5 estrellas">★★★★★</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>“Soy celíaca y me explicaron todos los platos sin gluten. Se agradece mucho que la carta lo indique claramente.”</blockquote>
+            <figcaption><strong>Isidora M.</strong><span class="stars" aria-label="5 estrellas">★★★★★</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horario y ubicación -->
+    <section class="section" id="ubicacion">
+      <div class="wrap location">
+        <div class="reveal">
+          <p class="kicker">Horario y ubicación</p>
+          <h2>Te esperamos en el Cerro Alegre</h2>
+          <p class="address">Pasaje Templeman 245, Cerro Alegre, Valparaíso<br><span>A pasos del ascensor Reina Victoria.</span></p>
+          <table class="hours" aria-label="Horario de atención">
+            <tbody id="hours">
+              <tr data-day="1"><th>Lunes</th><td>Cerrado</td></tr>
+              <tr data-day="2"><th>Martes</th><td>13:00–16:00 · 19:30–23:30</td></tr>
+              <tr data-day="3"><th>Miércoles</th><td>13:00–16:00 · 19:30–23:30</td></tr>
+              <tr data-day="4"><th>Jueves</th><td>13:00–16:00 · 19:30–23:30</td></tr>
+              <tr data-day="5"><th>Viernes</th><td>13:00–16:00 · 19:30–23:30</td></tr>
+              <tr data-day="6"><th>Sábado</th><td>13:00–16:00 · 19:30–23:30</td></tr>
+              <tr data-day="0"><th>Domingo</th><td>13:00–17:00</td></tr>
+            </tbody>
+          </table>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=-33.0431,-71.6271" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn-outline" href="#reservar">Reservar mesa</a>
+          </div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa de la ubicación de Brasa y Sal" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.6331%2C-33.0466%2C-71.6211%2C-33.0396&amp;layer=mapnik&amp;marker=-33.0431%2C-71.6271"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas -->
+    <section class="section alt" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head reveal">
+          <p class="kicker">Preguntas frecuentes</p>
+          <h2>Antes de venir</h2>
+        </header>
+        <div class="faq reveal">
+          <details><summary>¿Es necesario reservar?</summary><p>No es obligatorio, pero viernes, sábado y domingo se llena. Con reserva te aseguras mesa, y si quieres terraza, mejor aún.</p></details>
+          <details><summary>¿Tienen opciones vegetarianas, veganas o sin gluten?</summary><p>Sí. En la carta marcamos los platos vegetarianos y sin gluten, y la cocina puede adaptar varios platos para veganos. Avísanos al reservar.</p></details>
+          <details><summary>¿Se puede ir con mascotas?</summary><p>En la terraza sí, con correa. En el salón interior solo perros de asistencia.</p></details>
+          <details><summary>¿Hay estacionamiento?</summary><p>No tenemos estacionamiento propio. Recomendamos subir en el ascensor Reina Victoria o en taxi, porque las calles del cerro son angostas.</p></details>
+          <details><summary>¿Puedo llevar mi propio vino?</summary><p>Sí, con un descorche de $6.000 por botella.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="logo" href="#inicio">Brasa <em>&amp;</em> Sal</a>
+        <p>Cocina de mar y parrilla · Pasaje Templeman 245, Cerro Alegre, Valparaíso</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Instagram (demo)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7.9c0-1.5-.5-2.9-1.5-3.9A5.4 5.4 0 0 0 16.5 2.5C15 2.4 9 2.4 7.5 2.5A5.4 5.4 0 0 0 3.6 4 5.4 5.4 0 0 0 2.1 7.9c-.1 1.5-.1 6.7 0 8.2 0 1.5.5 2.9 1.5 3.9a5.4 5.4 0 0 0 3.9 1.5c1.5.1 7.5.1 9 0a5.4 5.4 0 0 0 3.9-1.5 5.4 5.4 0 0 0 1.5-3.9c.1-1.5.1-6.7 0-8.2Zm-2.1 9.8a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.2 3.2 0 0 1 6.3 4.5c1.3-.5 4.3-.4 5.7-.4s4.4-.1 5.7.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.7Z" fill="currentColor"/></svg></a>
+        <a href="#reservar" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z" fill="currentColor"/></svg></a>
+      </div>
+      <p class="credit">© <span id="year">2027</span> Brasa &amp; Sal · Sitio de demostración: el negocio, los precios y las opiniones son ficticios. Fotos de dominio público (CC0). Diseño y desarrollo: <a href="https://bastianlazo.github.io" target="_blank" rel="noopener">Bastián Lazo</a>.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="#reservar" aria-label="Reservar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
