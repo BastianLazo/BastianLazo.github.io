@@ -4,7 +4,8 @@
   document.documentElement.classList.remove("no-js");
 
   // Número de WhatsApp del negocio (formato internacional, sin "+" ni espacios).
-  const WHATSAPP = "56987654321";
+  const WHATSAPP = (window.DEMO && window.DEMO.whatsapp) || "56987654321";
+  const BRAND = (window.DEMO && window.DEMO.brand) || "Brasa & Sal";
   const TIMEZONE = "America/Santiago";
   const SLOT_MINUTES = 30;
   // Turnos por día de la semana (0 = domingo). La última reserva es 1 hora antes del cierre de cada turno.
@@ -176,7 +177,7 @@
     const dateText = new Date(`${fecha.value}T12:00:00`).toLocaleDateString("es-CL", { weekday: "long", day: "numeric", month: "long" });
     const people = $("#personas").value === "9+" ? "9 o más (grupo)" : $("#personas").value;
     const lines = [
-      "¡Hola, Brasa & Sal! Quiero reservar una mesa:",
+      `¡Hola, ${BRAND}! Quiero reservar una mesa:`,
       `• Nombre: ${$("#nombre").value.trim()}`,
       `• Personas: ${people}`,
       `• Día: ${dateText}`,
@@ -192,11 +193,11 @@
 
   $("#takeaway").addEventListener("click", (e) => {
     e.preventDefault();
-    openWhatsApp("¡Hola, Brasa & Sal! Quiero hacer un pedido para retirar:\n• ");
+    openWhatsApp(`¡Hola, ${BRAND}! Quiero hacer un pedido para retirar:\n• `);
   });
   $("#events-btn").addEventListener("click", (e) => {
     e.preventDefault();
-    openWhatsApp("¡Hola, Brasa & Sal! Quiero cotizar un evento:\n• Tipo de evento: \n• Fecha aproximada: \n• Cantidad de personas: ");
+    openWhatsApp(`¡Hola, ${BRAND}! Quiero cotizar un evento:\n• Tipo de evento: \n• Fecha aproximada: \n• Cantidad de personas: `);
   });
 
   // Aparición suave

@@ -45,6 +45,8 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: .01em; line-height: 1.
 .nav.scrolled { background: rgba(15,15,16,.94); border-color: var(--line); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: .08em; }
+.logo.logo-long { font-size: 18px; line-height: 1.15; letter-spacing: .05em; }
+.logo-mark { flex-shrink: 0; }
 .logo small { color: var(--gold); font-size: 13px; letter-spacing: .3em; margin-left: 4px; }
 .logo-mark { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--gold); color: #17120a; font-size: 20px; }
 .menu { display: flex; align-items: center; gap: 26px; }
@@ -212,6 +214,7 @@ select:disabled { opacity: .55; }
   .form { padding: 22px; }
   .footer-inner { grid-template-columns: 1fr; }
   .demo-bar { font-size: 12.5px; }
+  .logo.logo-long { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

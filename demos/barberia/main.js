@@ -4,7 +4,8 @@
   document.documentElement.classList.remove("no-js");
 
   // Número de WhatsApp del negocio (formato internacional, sin "+" ni espacios).
-  const WHATSAPP = "56912345678";
+  const WHATSAPP = (window.DEMO && window.DEMO.whatsapp) || "56912345678";
+  const BRAND = (window.DEMO && window.DEMO.brand) || "Filo Barbería";
   const TIMEZONE = "America/Santiago";
   const SLOT_MINUTES = 30;
   // Horario por día de la semana (0 = domingo). null = cerrado.
@@ -154,7 +155,7 @@
       weekday: "long", day: "numeric", month: "long",
     });
     const message = [
-      "¡Hola, Filo Barbería! Quiero reservar una hora:",
+      `¡Hola, ${BRAND}! Quiero reservar una hora:`,
       `• Nombre: ${$("#nombre").value.trim()}`,
       `• Servicio: ${$("#servicio").value}`,
       `• Barbero: ${$("#barbero").value}`,
